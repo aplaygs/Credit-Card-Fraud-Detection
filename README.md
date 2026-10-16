@@ -35,7 +35,7 @@ uv run --locked --extra dashboard streamlit run dashboard.py --server.address 12
 
 ## Постановка эксперимента
 
-Источник — [Worldline / Machine Learning Group, ULB](https://www.kaggle.com/mlg-ulb/creditcardfraud/), [копия TensorFlow](https://www.tensorflow.org/tutorials/structured_data/imbalanced_data). За два дня в сентябре 2013 года собрано 284 807 операций, из них 492 мошеннические. Условия использования и ссылки на работы авторов приведены в карточке набора.
+Источник — [Worldline / Machine Learning Group, ULB](https://www.kaggle.com/mlg-ulb/creditcardfraud/), [копия TensorFlow](https://www.tensorflow.org/tutorials/structured_data/imbalanced_data). Набор охватывает два дня 2013 года и содержит 284 807 операций, из них 492 мошеннические. Условия использования и ссылки на работы авторов приведены в карточке набора.
 
 | Период | Секунды от начала | Операций | Из них мошеннических |
 |---|---:|---:|---:|
